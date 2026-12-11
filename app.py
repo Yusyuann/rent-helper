@@ -14,7 +14,7 @@ from google import genai
 # ================= 1. 設定區 =================
 # 請把雙引號內的文字，替換成你在階段一複製的 API Key
 client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
-client = genai.Client(api_key=API_KEY)
+client = genai.Client(api_key=st.secrets["GEMINI_API_KEY"])
 
 # ================= 2. RAG 知識庫與 AI 分析引擎 =================
 @st.cache_resource

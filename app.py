@@ -71,7 +71,7 @@ def analyze_contract_with_rag(contract_text, retrieved_laws):
 4. 提供可直接複製的「建議修改條文範本」。
 """
     response = client.models.generate_content(
-        model="gemini-2.5-flash",
+        model="gemini-3.5-flash-lite",
         contents=prompt,
     )
     return response.text
